@@ -29,7 +29,7 @@ uvicorn-worker==0.3.0  # https://github.com/Kludex/uvicorn-worker
 
 # Django
 # ------------------------------------------------------------------------------
-django==5.1.11  # pyup: < 5.2 # https://www.djangoproject.com/
+django==5.2.1  # pyup: < 5.2 # https://www.djangoproject.com/
 django-environ==0.12.0  # https://github.com/joke2k/django-environ
 django-model-utils==5.0.0  # https://github.com/jazzband/django-model-utils
 django-allauth[mfa]==65.10.0  # https://github.com/pennersr/django-allauth
@@ -50,6 +50,14 @@ drf-spectacular==0.28.0  # https://github.com/tfranzel/drf-spectacular
 django-webpack-loader==3.2.1  # https://github.com/django-webpack/django-webpack-loader
 {%- endif %}
 
+
+
+##### custom ########
+django-jazzmin==3.0.1
 psycopg2-binary==2.9.10
-django-extensions==3.2.3
-django-debug-toolbar==5.2.0
+django-debug-toolbar==6.0.0  # https://github.com/jazzband/django-debug-toolbar
+django-extensions==4.1  # https://github.com/django-extensions/django-extensions
+django-json-widget==2.1.0
+django-better-admin-arrayfield==1.4.2
+django-filter==25.2
+drf-standardized-errors==0.15.0
